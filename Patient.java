@@ -11,7 +11,7 @@ public class Patient
         doctorName = "Rafael P.";
     }
     public boolean hasDoctor(String name){
-        if (name == this.name){
+        if (name == doctorName){
             return true;
         }
         else {
@@ -28,8 +28,8 @@ public class Patient
     }
     public void printFeverAlert(){
         for(int i = 0; i < temperature.size(); i++){
-            if (temperature.get(i + 1) >= 37.5){
-                System.out.print("Fever alert: " + temperature.get(i + 1));
+            if (temperature.get(i) >= 37.5){
+                System.out.print("Fever alert: " + i + ": " + temperature.get(i));
             }
         }
     }
